@@ -12,6 +12,6 @@ public class SocialMediaApp {
         post.setNotification("Your post got 5 new likes!");
 
         post.removeObserver(analyticsDashboard);
-        post.setNotification("Your post went viral!");
+        post.setNotification("Someone reposted your post!");
     }
 }
