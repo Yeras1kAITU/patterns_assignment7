@@ -1,4 +1,13 @@
-package PACKAGE_NAME;
+class AnalyticsDashboard implements Observer {
+    private String notification;
 
-public class AnalyticsDashboard {
+    @Override
+    public void update(String notification) {
+        this.notification = notification;
+        display();
+    }
+
+    private void display() {
+        System.out.println("Analytics Dashboard: " + notification);
+    }
 }

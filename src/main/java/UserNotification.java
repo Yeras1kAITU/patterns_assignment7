@@ -1,4 +1,13 @@
-package PACKAGE_NAME;
+class UserNotification implements Observer {
+    private String notification;
 
-public class UserNotification {
+    @Override
+    public void update(String notification) {
+        this.notification = notification;
+        display();
+    }
+
+    private void display() {
+        System.out.println("User Notification: " + notification);
+    }
 }
