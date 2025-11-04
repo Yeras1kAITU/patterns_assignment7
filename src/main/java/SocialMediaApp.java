@@ -1,3 +1,8 @@
+import observer.AnalyticsDashboard;
+import observer.Observer;
+import observer.UserNotification;
+import subject.SocialMediaPost;
+
 public class SocialMediaApp {
     public static void main(String[] args) {
         SocialMediaPost post = new SocialMediaPost();

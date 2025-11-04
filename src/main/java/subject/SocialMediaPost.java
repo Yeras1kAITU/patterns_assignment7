@@ -1,7 +1,11 @@
+package subject;
+
+import observer.Observer;
+
 import java.util.ArrayList;
 import java.util.List;
 
-class SocialMediaPost implements Subject {
+public class SocialMediaPost implements Subject {
     private final List<Observer> observers = new ArrayList<>();
     private String notification = "";
 

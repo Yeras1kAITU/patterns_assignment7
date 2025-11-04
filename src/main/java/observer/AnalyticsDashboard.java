@@ -1,4 +1,6 @@
-class AnalyticsDashboard implements Observer {
+package observer;
+
+public class AnalyticsDashboard implements Observer {
     private String notification;
 
     @Override

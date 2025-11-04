@@ -1,4 +1,6 @@
-class UserNotification implements Observer {
+package observer;
+
+public class UserNotification implements Observer {
     private String notification;
 
     @Override
