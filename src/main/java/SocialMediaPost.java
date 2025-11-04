@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class SocialMediaPost implements Subject {
-    private List<Observer> observers = new ArrayList<>();
+    private final List<Observer> observers = new ArrayList<>();
     private String notification = "";
 
     @Override
